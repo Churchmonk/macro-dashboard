@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-11-28T04:41:45.844993",
+  "updated_at": "2026-11-29T03:41:02.710489",
   "limit": 100,
   "events": [
+    {
+      "timestamp": "2026-11-29T03:41:02.708181",
+      "timestamp_kst": "2026-11-29 03:41 KST",
+      "mode": "daily",
+      "trigger": "schedule",
+      "actor": "Churchmonk",
+      "duration_sec": 4.9,
+      "keys_touched": [
+        "vix",
+        "move",
+        "hyg",
+        "us3m",
+        "us2y",
+        "us5y",
+        "us10y",
+        "us30y",
+        "spread_10y2y",
+        "jp10y",
+        "us_jp_spread_bp",
+        "rrp",
+        "ig_oas",
+        "hy_oas",
+        "bei_10y",
+        "real_rate_10y",
+        "skew",
+        "spx",
+        "usdjpy",
+        "dxy",
+        "gold",
+        "wti_uso"
+      ],
+      "keys_updated": [
+        "gold"
+      ],
+      "diffs": {
+        "gold.current": {
+          "old": 3654.0,
+          "new": 3655.0
+        }
+      },
+      "status": "success",
+      "github_run_id": "46221452323",
+      "github_workflow": "Daily macro update"
+    },
     {
       "timestamp": "2026-11-28T04:41:45.842603",
       "timestamp_kst": "2026-11-28 04:41 KST",
@@ -10244,50 +10288,6 @@
       },
       "status": "success",
       "github_run_id": "34175616943",
-      "github_workflow": "Daily macro update"
-    },
-    {
-      "timestamp": "2026-09-07T00:56:01.909804",
-      "timestamp_kst": "2026-09-07 00:56 KST",
-      "mode": "daily",
-      "trigger": "schedule",
-      "actor": "Churchmonk",
-      "duration_sec": 6.0,
-      "keys_touched": [
-        "vix",
-        "move",
-        "hyg",
-        "us3m",
-        "us2y",
-        "us5y",
-        "us10y",
-        "us30y",
-        "spread_10y2y",
-        "jp10y",
-        "us_jp_spread_bp",
-        "rrp",
-        "ig_oas",
-        "hy_oas",
-        "bei_10y",
-        "real_rate_10y",
-        "skew",
-        "spx",
-        "usdjpy",
-        "dxy",
-        "gold",
-        "wti_uso"
-      ],
-      "keys_updated": [
-        "dxy"
-      ],
-      "diffs": {
-        "dxy.current": {
-          "old": 99.16,
-          "new": 99.18
-        }
-      },
-      "status": "success",
-      "github_run_id": "34071348860",
       "github_workflow": "Daily macro update"
     }
   ]
