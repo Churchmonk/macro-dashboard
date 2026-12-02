@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-02T18:09:16.451337",
+  "updated_at": "2026-12-02T20:00:25.348649",
   "limit": 100,
   "events": [
+    {
+      "timestamp": "2026-12-02T20:00:25.345040",
+      "timestamp_kst": "2026-12-02 20:00 KST",
+      "mode": "monthly",
+      "trigger": "schedule",
+      "actor": "Churchmonk",
+      "duration_sec": 35.3,
+      "keys_touched": [
+        "fed_funds",
+        "unemployment",
+        "nfp",
+        "jolts",
+        "cpi_annual",
+        "ism_pmi",
+        "china_lpr"
+      ],
+      "keys_updated": [
+        "jolts",
+        "ism_pmi"
+      ],
+      "diffs": {
+        "jolts.current_M": {
+          "old": 7.52,
+          "new": 7.74
+        },
+        "ism_pmi.current": {
+          "old": 55.5,
+          "new": 55.4
+        }
+      },
+      "status": "success",
+      "github_run_id": "46958219051",
+      "github_workflow": "Monthly macro update"
+    },
     {
       "timestamp": "2026-12-02T18:09:16.449020",
       "timestamp_kst": "2026-12-02 18:09 KST",
@@ -10254,41 +10288,6 @@
       "status": "success",
       "github_run_id": "34548804444",
       "github_workflow": "Daily macro update"
-    },
-    {
-      "timestamp": "2026-09-10T23:20:27.829152",
-      "timestamp_kst": "2026-09-10 23:20 KST",
-      "mode": "weekly",
-      "trigger": "schedule",
-      "actor": "Churchmonk",
-      "duration_sec": 2.3,
-      "keys_touched": [
-        "fed_balance",
-        "tga",
-        "bank_reserves",
-        "wres_series",
-        "rmp",
-        "net_liq_series",
-        "net_liq_spx",
-        "jobless_claims"
-      ],
-      "keys_updated": [
-        "tga",
-        "bank_reserves"
-      ],
-      "diffs": {
-        "tga.current_B": {
-          "old": 967.9,
-          "new": 883.3
-        },
-        "bank_reserves.current_B": {
-          "old": 2894.5,
-          "new": 2991.3
-        }
-      },
-      "status": "success",
-      "github_run_id": "34541682281",
-      "github_workflow": "Weekly macro update"
     }
   ]
 }
