@@ -1,7 +1,160 @@
 {
-  "updated_at": "2026-12-08T08:08:07.840696",
+  "updated_at": "2026-12-09T07:37:13.396386",
   "limit": 100,
   "events": [
+    {
+      "timestamp": "2026-12-09T07:37:13.393463",
+      "timestamp_kst": "2026-12-09 07:37 KST",
+      "mode": "daily",
+      "trigger": "schedule",
+      "actor": "Churchmonk",
+      "duration_sec": 11.2,
+      "keys_touched": [
+        "vix",
+        "move",
+        "hyg",
+        "us3m",
+        "us2y",
+        "us5y",
+        "us10y",
+        "us30y",
+        "spread_10y2y",
+        "jp10y",
+        "us_jp_spread_bp",
+        "rrp",
+        "ig_oas",
+        "hy_oas",
+        "bei_10y",
+        "real_rate_10y",
+        "skew",
+        "spx",
+        "usdjpy",
+        "dxy",
+        "gold",
+        "wti_uso"
+      ],
+      "keys_updated": [
+        "vix",
+        "move",
+        "hyg",
+        "us3m",
+        "us2y",
+        "us5y",
+        "us10y",
+        "us30y",
+        "spread_10y2y",
+        "jp10y",
+        "us_jp_spread_bp",
+        "rrp",
+        "ig_oas",
+        "hy_oas",
+        "bei_10y",
+        "real_rate_10y",
+        "skew",
+        "spx",
+        "usdjpy",
+        "dxy",
+        "gold",
+        "wti_uso"
+      ],
+      "diffs": {
+        "vix.current": {
+          "old": 23.26,
+          "new": 21.83
+        },
+        "move.current": {
+          "old": 94.2,
+          "new": 93.5
+        },
+        "hyg.current": {
+          "old": 76.16,
+          "new": 76.21
+        },
+        "hyg.hv10": {
+          "old": 3.44,
+          "new": 3.15
+        },
+        "us3m.current": {
+          "old": 4.34,
+          "new": 4.37
+        },
+        "us2y.current": {
+          "old": 4.8,
+          "new": 4.805
+        },
+        "us5y.current": {
+          "old": 4.85,
+          "new": 4.84
+        },
+        "us10y.current": {
+          "old": 5.001,
+          "new": 4.991
+        },
+        "us30y.current": {
+          "old": 5.359,
+          "new": 5.358
+        },
+        "spread_10y2y.current": {
+          "old": 0.201,
+          "new": 0.186
+        },
+        "jp10y.current": {
+          "old": 2.684,
+          "new": 2.653
+        },
+        "us_jp_spread_bp.current": {
+          "old": 231.7,
+          "new": 233.8
+        },
+        "rrp.current_B": {
+          "old": 0.7,
+          "new": 0.5
+        },
+        "ig_oas.current_bp": {
+          "old": 94.0,
+          "new": 96.0
+        },
+        "hy_oas.current_bp": {
+          "old": 355.0,
+          "new": 363.0
+        },
+        "bei_10y.current": {
+          "old": 2.12,
+          "new": 2.13
+        },
+        "real_rate_10y.current": {
+          "old": 2.88,
+          "new": 2.86
+        },
+        "skew.current": {
+          "old": 146.9,
+          "new": 145.3
+        },
+        "spx.current": {
+          "old": 7223.0,
+          "new": 7257.0
+        },
+        "usdjpy.current": {
+          "old": 160.4,
+          "new": 160.95
+        },
+        "dxy.current": {
+          "old": 104.64,
+          "new": 104.74
+        },
+        "gold.current": {
+          "old": 3776.0,
+          "new": 3756.0
+        },
+        "wti_uso.current": {
+          "old": 135.47,
+          "new": 137.17
+        }
+      },
+      "status": "success",
+      "github_run_id": "48253484727",
+      "github_workflow": "Daily macro update"
+    },
     {
       "timestamp": "2026-12-08T08:08:07.837646",
       "timestamp_kst": "2026-12-08 08:08 KST",
@@ -10101,56 +10254,6 @@
       "status": "success",
       "github_run_id": "35294508128",
       "github_workflow": "Daily macro update"
-    },
-    {
-      "timestamp": "2026-09-17T23:37:04.658149",
-      "timestamp_kst": "2026-09-17 23:37 KST",
-      "mode": "weekly",
-      "trigger": "schedule",
-      "actor": "Churchmonk",
-      "duration_sec": 2.7,
-      "keys_touched": [
-        "fed_balance",
-        "tga",
-        "bank_reserves",
-        "wres_series",
-        "rmp",
-        "net_liq_series",
-        "net_liq_spx",
-        "jobless_claims"
-      ],
-      "keys_updated": [
-        "fed_balance",
-        "tga",
-        "bank_reserves",
-        "rmp",
-        "jobless_claims"
-      ],
-      "diffs": {
-        "fed_balance.current_T": {
-          "old": 6.74,
-          "new": 6.75
-        },
-        "tga.current_B": {
-          "old": 883.3,
-          "new": 877.0
-        },
-        "bank_reserves.current_B": {
-          "old": 2991.3,
-          "new": 3013.8
-        },
-        "rmp.cumulative_B": {
-          "old": 243.6,
-          "new": 245.7
-        },
-        "jobless_claims.current_K": {
-          "old": 206.0,
-          "new": 196.0
-        }
-      },
-      "status": "success",
-      "github_run_id": "35287621310",
-      "github_workflow": "Weekly macro update"
     }
   ]
 }
