@@ -1,7 +1,155 @@
 {
-  "updated_at": "2026-12-09T07:37:13.396386",
+  "updated_at": "2026-12-10T11:13:54.398912",
   "limit": 100,
   "events": [
+    {
+      "timestamp": "2026-12-10T11:13:54.396477",
+      "timestamp_kst": "2026-12-10 11:13 KST",
+      "mode": "daily",
+      "trigger": "schedule",
+      "actor": "Churchmonk",
+      "duration_sec": 5.7,
+      "keys_touched": [
+        "vix",
+        "move",
+        "hyg",
+        "us3m",
+        "us2y",
+        "us5y",
+        "us10y",
+        "us30y",
+        "spread_10y2y",
+        "jp10y",
+        "us_jp_spread_bp",
+        "rrp",
+        "ig_oas",
+        "hy_oas",
+        "bei_10y",
+        "real_rate_10y",
+        "skew",
+        "spx",
+        "usdjpy",
+        "dxy",
+        "gold",
+        "wti_uso"
+      ],
+      "keys_updated": [
+        "vix",
+        "move",
+        "hyg",
+        "us2y",
+        "us5y",
+        "us10y",
+        "us30y",
+        "spread_10y2y",
+        "jp10y",
+        "us_jp_spread_bp",
+        "rrp",
+        "ig_oas",
+        "hy_oas",
+        "bei_10y",
+        "real_rate_10y",
+        "skew",
+        "spx",
+        "usdjpy",
+        "dxy",
+        "gold",
+        "wti_uso"
+      ],
+      "diffs": {
+        "vix.current": {
+          "old": 21.83,
+          "new": 21.53
+        },
+        "move.current": {
+          "old": 93.5,
+          "new": 88.7
+        },
+        "hyg.current": {
+          "old": 76.21,
+          "new": 76.34
+        },
+        "hyg.hv10": {
+          "old": 3.15,
+          "new": 3.28
+        },
+        "us2y.current": {
+          "old": 4.805,
+          "new": 4.797
+        },
+        "us5y.current": {
+          "old": 4.84,
+          "new": 4.85
+        },
+        "us10y.current": {
+          "old": 4.991,
+          "new": 4.948
+        },
+        "us30y.current": {
+          "old": 5.358,
+          "new": 5.32
+        },
+        "spread_10y2y.current": {
+          "old": 0.186,
+          "new": 0.151
+        },
+        "jp10y.current": {
+          "old": 2.653,
+          "new": 2.638
+        },
+        "us_jp_spread_bp.current": {
+          "old": 233.8,
+          "new": 231.0
+        },
+        "rrp.current_B": {
+          "old": 0.5,
+          "new": 0.3
+        },
+        "ig_oas.current_bp": {
+          "old": 96.0,
+          "new": 95.0
+        },
+        "hy_oas.current_bp": {
+          "old": 363.0,
+          "new": 360.0
+        },
+        "bei_10y.current": {
+          "old": 2.13,
+          "new": 2.11
+        },
+        "real_rate_10y.current": {
+          "old": 2.86,
+          "new": 2.84
+        },
+        "skew.current": {
+          "old": 145.3,
+          "new": 137.0
+        },
+        "spx.current": {
+          "old": 7257.0,
+          "new": 7258.0
+        },
+        "usdjpy.current": {
+          "old": 160.95,
+          "new": 161.11
+        },
+        "dxy.current": {
+          "old": 104.74,
+          "new": 104.65
+        },
+        "gold.current": {
+          "old": 3756.0,
+          "new": 3767.0
+        },
+        "wti_uso.current": {
+          "old": 137.17,
+          "new": 137.22
+        }
+      },
+      "status": "success",
+      "github_run_id": "48533220469",
+      "github_workflow": "Daily macro update"
+    },
     {
       "timestamp": "2026-12-09T07:37:13.393463",
       "timestamp_kst": "2026-12-09 07:37 KST",
@@ -10105,154 +10253,6 @@
       },
       "status": "success",
       "github_run_id": "35411643735",
-      "github_workflow": "Daily macro update"
-    },
-    {
-      "timestamp": "2026-09-18T01:14:57.690662",
-      "timestamp_kst": "2026-09-18 01:14 KST",
-      "mode": "daily",
-      "trigger": "schedule",
-      "actor": "Churchmonk",
-      "duration_sec": 9.2,
-      "keys_touched": [
-        "vix",
-        "move",
-        "hyg",
-        "us3m",
-        "us2y",
-        "us5y",
-        "us10y",
-        "us30y",
-        "spread_10y2y",
-        "jp10y",
-        "us_jp_spread_bp",
-        "rrp",
-        "ig_oas",
-        "hy_oas",
-        "bei_10y",
-        "real_rate_10y",
-        "skew",
-        "spx",
-        "usdjpy",
-        "dxy",
-        "gold",
-        "wti_uso"
-      ],
-      "keys_updated": [
-        "vix",
-        "move",
-        "hyg",
-        "us3m",
-        "us2y",
-        "us5y",
-        "us10y",
-        "us30y",
-        "spread_10y2y",
-        "jp10y",
-        "us_jp_spread_bp",
-        "rrp",
-        "ig_oas",
-        "hy_oas",
-        "real_rate_10y",
-        "skew",
-        "spx",
-        "usdjpy",
-        "dxy",
-        "gold",
-        "wti_uso"
-      ],
-      "diffs": {
-        "vix.current": {
-          "old": 17.71,
-          "new": 15.44
-        },
-        "move.current": {
-          "old": 80.7,
-          "new": 76.2
-        },
-        "hyg.current": {
-          "old": 78.42,
-          "new": 78.72
-        },
-        "hyg.hv10": {
-          "old": 2.57,
-          "new": 3.48
-        },
-        "us3m.current": {
-          "old": 4.11,
-          "new": 4.14
-        },
-        "us2y.current": {
-          "old": 4.728,
-          "new": 4.683
-        },
-        "us5y.current": {
-          "old": 4.83,
-          "new": 4.86
-        },
-        "us10y.current": {
-          "old": 4.996,
-          "new": 4.94
-        },
-        "us30y.current": {
-          "old": 5.334,
-          "new": 5.291
-        },
-        "spread_10y2y.current": {
-          "old": 0.268,
-          "new": 0.254
-        },
-        "jp10y.current": {
-          "old": 2.993,
-          "new": 2.96
-        },
-        "us_jp_spread_bp.current": {
-          "old": 200.3,
-          "new": 198.0
-        },
-        "rrp.current_B": {
-          "old": 5.4,
-          "new": 0.3
-        },
-        "ig_oas.current_bp": {
-          "old": 80.0,
-          "new": 78.0
-        },
-        "hy_oas.current_bp": {
-          "old": 276.0,
-          "new": 270.0
-        },
-        "real_rate_10y.current": {
-          "old": 2.67,
-          "new": 2.61
-        },
-        "skew.current": {
-          "old": 145.9,
-          "new": 145.7
-        },
-        "spx.current": {
-          "old": 7552.0,
-          "new": 7638.0
-        },
-        "usdjpy.current": {
-          "old": 156.11,
-          "new": 156.19
-        },
-        "dxy.current": {
-          "old": 100.33,
-          "new": 100.23
-        },
-        "gold.current": {
-          "old": 4283.0,
-          "new": 4272.0
-        },
-        "wti_uso.current": {
-          "old": 156.17,
-          "new": 155.31
-        }
-      },
-      "status": "success",
-      "github_run_id": "35294508128",
       "github_workflow": "Daily macro update"
     }
   ]
